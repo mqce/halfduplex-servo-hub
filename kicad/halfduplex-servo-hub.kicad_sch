@@ -5,7 +5,7 @@
 	(uuid "b279606f-879e-4e2b-bf83-6913d967f957")
 	(paper "User" 353 250)
 	(title_block
-		(title "5-pin integrated servo power")
+		(title "Halfduplex servo hub")
 		(date "2026-12-06")
 		(rev "A")
 		(comment 1 "TYPE-C 6P, 22uF, 100nF, SS54, A2505WV-3P, KF301-5.0-2P, 100k")
@@ -8341,7 +8341,7 @@
 			(uuid "9641db9e-cc00-4e4f-bd53-be37c1801ad4")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "C_OUT1")
 					(unit 1)
@@ -8476,7 +8476,7 @@
 			(uuid "3cf360a2-5767-4e55-9baa-0d3cb09a8991")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R_FB1")
 					(unit 1)
@@ -8554,7 +8554,7 @@
 			(uuid "e31f2478-4e62-52a8-aee6-afc0494b6703")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "#FLG05")
 					(unit 1)
@@ -8689,7 +8689,7 @@
 			(uuid "6dcc4b0b-8443-4505-bca2-877c2bb3a7da")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R_GPD")
 					(unit 1)
@@ -8824,7 +8824,7 @@
 			(uuid "478bc531-91ed-4c9e-a5c2-ef4709cbb4e8")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R4")
 					(unit 1)
@@ -8959,7 +8959,7 @@
 			(uuid "38ef53dc-8d38-4eec-89e4-fa7324745f48")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R5")
 					(unit 1)
@@ -9094,7 +9094,7 @@
 			(uuid "ecbcbe79-387f-4f00-b692-d01325ce9f33")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "D_TVS")
 					(unit 1)
@@ -9172,7 +9172,7 @@
 			(uuid "9c1e9a26-8c31-57da-b528-dd4acd6deb17")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "#FLG08")
 					(unit 1)
@@ -9250,7 +9250,7 @@
 			(uuid "c804d65c-d542-5e2d-82c4-fd43b57f1046")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "#FLG06")
 					(unit 1)
@@ -9388,7 +9388,7 @@
 			(uuid "1c0b50f0-9b6f-4267-bc3d-ee1aa7f79e4a")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "Q1")
 					(unit 1)
@@ -9523,7 +9523,7 @@
 			(uuid "25d124c2-cc76-4b14-a811-3c8dc32fd1c4")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "D_LED")
 					(unit 1)
@@ -9658,7 +9658,7 @@
 			(uuid "c1b7a252-beeb-4a0c-a47b-9f3d07b9804b")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "C_ESP")
 					(unit 1)
@@ -9793,7 +9793,7 @@
 			(uuid "9abc5ab2-7b43-42ee-86c0-78776fc792f0")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R_LED")
 					(unit 1)
@@ -9871,7 +9871,7 @@
 			(uuid "f5304499-fe49-5f2c-afb8-a02aef33f399")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "#FLG04")
 					(unit 1)
@@ -10006,7 +10006,7 @@
 			(uuid "6a0095fe-9164-455f-8fdf-117627efec44")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "C2")
 					(unit 1)
@@ -10141,7 +10141,7 @@
 			(uuid "9051699b-259d-4ea0-91ad-d16665683025")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "C_IN1")
 					(unit 1)
@@ -10276,7 +10276,7 @@
 			(uuid "5c5a40be-575e-4147-ae48-1514abec0112")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R_CC1")
 					(unit 1)
@@ -10420,7 +10420,7 @@
 			(uuid "3fb8ce48-1ee3-472f-91f4-55a1f6f49b47")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "U2")
 					(unit 1)
@@ -10555,7 +10555,7 @@
 			(uuid "c2ea81f9-9b00-42fa-936f-10b62eeb26ad")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R2")
 					(unit 1)
@@ -10633,7 +10633,7 @@
 			(uuid "8fb2fec4-c1f7-52d0-a054-262b42ce9cd7")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "#FLG03")
 					(unit 1)
@@ -10768,7 +10768,7 @@
 			(uuid "ab48b9f7-b8a2-4989-bb05-b17f4a120fe2")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R1")
 					(unit 1)
@@ -10904,7 +10904,7 @@
 			(uuid "7afcd6c1-2249-4f6c-9b07-825dd7f75ffb")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "D_EXT")
 					(unit 1)
@@ -11048,7 +11048,7 @@
 			(uuid "297e49d2-ea0c-4182-93e0-3ca0157f0c97")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "J_ESP")
 					(unit 1)
@@ -11183,7 +11183,7 @@
 			(uuid "6cac9152-fb1f-4425-acdd-3f92131c10be")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "D_BUCK")
 					(unit 1)
@@ -11318,7 +11318,7 @@
 			(uuid "e6ed5f93-c155-44e7-85d4-3a5c854c387f")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "J_TERM")
 					(unit 1)
@@ -11453,7 +11453,7 @@
 			(uuid "09f02721-1071-4b21-98a8-bfe80f332d60")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "C_BS")
 					(unit 1)
@@ -11591,7 +11591,7 @@
 			(uuid "87a9733c-e5fe-4360-9f63-b593c68ac12e")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "J_SRV2")
 					(unit 1)
@@ -11726,7 +11726,7 @@
 			(uuid "0eda586d-fa83-44eb-b2ad-24446705558b")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "C_IN2")
 					(unit 1)
@@ -11804,7 +11804,7 @@
 			(uuid "d1828e6b-9c0b-5a0f-a0e9-af68493f2a33")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "#FLG02")
 					(unit 1)
@@ -11943,7 +11943,7 @@
 			(uuid "84ff47c1-1103-4671-a896-8fc7d7a36695")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "Q_USB2")
 					(unit 1)
@@ -12087,7 +12087,7 @@
 			(uuid "21994244-8f58-475d-92d5-493ada73ca40")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "U1")
 					(unit 1)
@@ -12234,7 +12234,7 @@
 			(uuid "0d2ec96f-a289-4ec8-94b7-acb9c3a4b676")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "U3")
 					(unit 1)
@@ -12312,7 +12312,7 @@
 			(uuid "9decf29f-769d-52fc-a7bc-8bc24eaf5134")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "#FLG07")
 					(unit 1)
@@ -12447,7 +12447,7 @@
 			(uuid "a1ff109e-06ea-4a25-abb2-2f43662bff37")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R_FB2")
 					(unit 1)
@@ -12582,7 +12582,7 @@
 			(uuid "18c0bd08-79f5-48dc-a2fe-c6206fa5e0fb")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R3")
 					(unit 1)
@@ -12717,7 +12717,7 @@
 			(uuid "d3d64162-e9e8-437f-bc63-4246e4949434")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "L1")
 					(unit 1)
@@ -12852,7 +12852,7 @@
 			(uuid "c85a2812-8968-440c-afe6-6285a61070da")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "C_OUT2")
 					(unit 1)
@@ -12987,7 +12987,7 @@
 			(uuid "6f7eb0ca-946d-48d0-ab7f-ac99b939abb4")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R_EN")
 					(unit 1)
@@ -13122,7 +13122,7 @@
 			(uuid "d5b5d734-a363-4e14-a3d6-28e5c785494e")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "C_SRV")
 					(unit 1)
@@ -13261,7 +13261,7 @@
 			(uuid "019aedb0-09fc-4c8a-b73e-7bdc768ea334")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "Q_USB1")
 					(unit 1)
@@ -13411,7 +13411,7 @@
 			(uuid "cca908e2-3373-4d62-8085-d480b85bebca")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "J_USBC")
 					(unit 1)
@@ -13546,7 +13546,7 @@
 			(uuid "3f7ab403-e85f-4da4-b188-029017d626fd")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "R_CC2")
 					(unit 1)
@@ -13624,7 +13624,7 @@
 			(uuid "7737a07b-76cf-5987-b2a0-02315ffc871d")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "#FLG01")
 					(unit 1)
@@ -13759,7 +13759,7 @@
 			(uuid "9ebbf702-c65b-4ff1-9964-7c724de01efc")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "D_VIN")
 					(unit 1)
@@ -13895,7 +13895,7 @@
 			(uuid "396061b6-2648-4dd7-b33f-25a8bf5c6f20")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "D_USB")
 					(unit 1)
@@ -14034,7 +14034,7 @@
 			(uuid "ac38dbb5-a3df-4e24-a02d-4609fd61b0bf")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "J_SRV1")
 					(unit 1)
@@ -14169,7 +14169,7 @@
 			(uuid "56140a2c-248f-4bc2-91e5-a38d413c74dd")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "D_ESD")
 					(unit 1)
@@ -14304,7 +14304,7 @@
 			(uuid "4542fc8c-c062-4b35-b0e3-615463ff3079")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "C1")
 					(unit 1)
@@ -14439,7 +14439,7 @@
 			(uuid "d6e53135-1e09-48c1-bc98-8fe9c28b62f8")
 		)
 		(instances
-			(project "servo-5pin-power"
+			(project "halfduplex-servo-hub"
 				(path "/b279606f-879e-4e2b-bf83-6913d967f957"
 					(reference "C_BULK")
 					(unit 1)

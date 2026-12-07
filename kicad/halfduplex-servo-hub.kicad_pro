@@ -302,7 +302,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "servo-5pin-power.kicad_pro",
+    "filename": "halfduplex-servo-hub.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -497,8 +497,8 @@
     "page_layout_descr_file": "",
     "top_level_sheets": [
       {
-        "filename": "servo-5pin-power.kicad_sch",
-        "name": "servo-5pin-power",
+        "filename": "halfduplex-servo-hub.kicad_sch",
+        "name": "halfduplex-servo-hub",
         "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ]

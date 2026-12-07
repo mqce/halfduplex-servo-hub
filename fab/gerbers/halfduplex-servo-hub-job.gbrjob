@@ -5,12 +5,12 @@
       "Application": "Pcbnew",
       "Version": "10.0.8"
     },
-    "CreationDate": "2026-12-07T11:30:33+09:00"
+    "CreationDate": "2026-12-07T16:26:48+09:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
-      "Name": "servo-5pin-power",
-      "GUID": "73657276-6f2d-4357-9069-6e2d706f7765",
+      "Name": "halfduplex-servo-hub",
+      "GUID": "68616c66-6475-4706-9c65-782d73657276",
       "Revision": "A"
     },
     "Size": {
@@ -34,47 +34,47 @@
   ],
   "FilesAttributes": [
     {
-      "Path": "servo-5pin-power-F_Cu.gtl",
+      "Path": "halfduplex-servo-hub-F_Cu.gtl",
       "FileFunction": "Copper,L1,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "servo-5pin-power-B_Cu.gbl",
+      "Path": "halfduplex-servo-hub-B_Cu.gbl",
       "FileFunction": "Copper,L2,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "servo-5pin-power-F_Paste.gtp",
+      "Path": "halfduplex-servo-hub-F_Paste.gtp",
       "FileFunction": "SolderPaste,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "servo-5pin-power-B_Paste.gbp",
+      "Path": "halfduplex-servo-hub-B_Paste.gbp",
       "FileFunction": "SolderPaste,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "servo-5pin-power-F_Silkscreen.gto",
+      "Path": "halfduplex-servo-hub-F_Silkscreen.gto",
       "FileFunction": "Legend,Top",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "servo-5pin-power-B_Silkscreen.gbo",
+      "Path": "halfduplex-servo-hub-B_Silkscreen.gbo",
       "FileFunction": "Legend,Bot",
       "FilePolarity": "Positive"
     },
     {
-      "Path": "servo-5pin-power-F_Mask.gts",
+      "Path": "halfduplex-servo-hub-F_Mask.gts",
       "FileFunction": "SolderMask,Top",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "servo-5pin-power-B_Mask.gbs",
+      "Path": "halfduplex-servo-hub-B_Mask.gbs",
       "FileFunction": "SolderMask,Bot",
       "FilePolarity": "Negative"
     },
     {
-      "Path": "servo-5pin-power-Edge_Cuts.gm1",
+      "Path": "halfduplex-servo-hub-Edge_Cuts.gm1",
       "FileFunction": "Profile",
       "FilePolarity": "Positive"
     }
