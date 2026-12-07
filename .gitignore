@@ -1,0 +1,11 @@
+# KiCad
+*.lck
+*-backups/
+fp-info-cache
+~*
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# Local editor / tool history
+.history/
+.copper/
